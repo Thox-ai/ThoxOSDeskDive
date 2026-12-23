@@ -1,3 +1,7 @@
+> **Superseded by [ThoxDive](https://github.com/Thox-ai/ThoxDive) on 2026-12-22.** This fork is merged there through `847461b`, with the other THOX forks of DeskDive, and the command is now `thoxdive`. New work lands in ThoxDive. This repository is kept for its history.
+
+Agents: commit to Thox-ai/ThoxDive, not here. If this fork gains commits after `847461b`, merge them into ThoxDive first.
+
 # Agent Handoff: ThoxOSDeskDive
 
 Last verified: 2026-12-22 by Odette Lark, THOX.ai
